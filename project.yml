@@ -1,0 +1,15 @@
+name: HexPad
+options:
+  bundleIdPrefix: com.yoonicode
+targets:
+  HexPad:
+    type: application
+    platform: macOS
+    deploymentTarget: "13.0"
+    sources:
+      - HexPad
+    info:
+      path: HexPad/Info.plist
+      properties:
+        LSUIElement: true
+        NSPrincipalClass: NSApplication
